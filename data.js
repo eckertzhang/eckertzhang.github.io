@@ -19,7 +19,7 @@
 //              例："Hanyang Yu*", "Jingbo Zhang#+"
 //              也兼容旧写法：直接写整段 HTML 字符串（如团队署名）
 //   venue    : 发表信息（会自动包裹在 <em> 里，可含 <strong>）
-//   page/pdf/code/video/bibtex : 各类链接 URL，留空或删除则该按钮不显示
+//   page/pdf/code/models/video/bibtex : 各类链接 URL，留空或删除则该按钮不显示（models 为 Hugging Face 模型链接，显示 🤗 图标）
 //   show     : 是否在页面上展示（可选，默认展示）；写 show: false 则隐藏该论文，条目仍保留在此处
 //   pin      : 是否置顶（可选，默认不置顶）；写 pin: true 则排到列表最前面并加深背景色，
 //              多篇置顶时按在本文件中的先后顺序排列（折叠区的论文置顶后也会移到主列表顶部）
@@ -36,7 +36,12 @@ window.publicationsData = [
             "zipei fan#", "Jingbo Zhang#+", 
         ],
         venue: `Under review, 2026`, // alt: IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>), 2027
-        // page: "https://bestzzhang.github.io/VAM/",
+        page: "https://rainyrobo.github.io/SeGo-WAM/",
+        pdf: "",
+        code: "https://github.com/RainyRobo/SeGo-WAM",
+        models: "https://huggingface.co/RainyBot/SeGo-WAM",
+        video: "https://www.youtube.com/watch?v=JOTTueTcTvk",
+        bibtex: "",
         // show: false,
         pin: true,
     },

@@ -66,6 +66,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (pub.page)   links.push(`<a href="${pub.page}" ${ext} class="text-blue-600 hover:text-blue-800"><i class="fa-solid fa-house mr-1"></i>Project Page</a>`);
         if (pub.pdf)    links.push(`<a href="${pub.pdf}" ${ext} class="text-yellow-500 hover:text-yellow-800"><i class="fas fa-file-pdf mr-1"></i>PDF</a>`);
         if (pub.code)   links.push(`<a href="${pub.code}" ${ext} class="text-red-600 hover:text-red-800"><i class="fab fa-github mr-1"></i>Code</a>`);
+        if (pub.models) links.push(`<a href="${pub.models}" ${ext} class="text-orange-500 hover:text-orange-800"><span class="mr-1" aria-hidden="true">🤗</span>Models</a>`);
         if (pub.video)  links.push(`<a href="${pub.video}" ${ext} class="text-green-600 hover:text-green-800"><i class="fa-solid fa-video mr-1"></i>Video</a>`);
         if (pub.bibtex) links.push(`<a href="${pub.bibtex}" ${ext} class="text-purple-600 hover:text-purple-800"><i class="fas fa-quote-left mr-1"></i>BibTeX</a>`);
         return links.join('\n                                    ');
