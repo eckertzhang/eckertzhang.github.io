@@ -37,11 +37,11 @@ window.publicationsData = [
         ],
         venue: `Under review, 2026`, // alt: IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>), 2027
         page: "https://rainyrobo.github.io/SeGo-WAM/",
-        pdf: "",
+        pdf: "https://arxiv.org/pdf/2611.35609",
         code: "https://github.com/RainyRobo/SeGo-WAM",
         models: "https://huggingface.co/RainyBot/SeGo-WAM",
         video: "https://www.youtube.com/watch?v=JOTTueTcTvk",
-        bibtex: "",
+        bibtex: "./papers/2026_SeGo-WAM/liu2026sego.bib",
         // show: false,
         pin: true,
     },
