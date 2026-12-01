@@ -448,7 +448,7 @@ window.patentsData = [
     {
         image: "./patents/Geniworld.webp", // TODO: 修改为正确的专利图片路径
         title: "一种用于机器人操作的语义与几何驱动的世界动作生成方法",
-        patentNo: "2026110490",
+        patentNo: "2026110490CN",
         inventors: `<b>Jingbo Zhang</b>, Yu Liu, Haitao Lin, Zhitong Huang, Minglei Lu, He Zhang, Yuchen Zhou`,
         status: "review",
         statusText: "Under Review (Applied 2026-11-18)",
@@ -456,7 +456,7 @@ window.patentsData = [
     {
         image: "./patents/Geniworld.webp", // TODO: 修改为正确的专利图片路径
         title: "一种支持灵活提示的三维铰接物体结构与运动统一预测方法及系统",
-        patentNo: "2026110519",
+        patentNo: "2026110519CN",
         inventors: `<b>Jingbo Zhang</b>, Chaoqun Ma, Shuhan Shen, Mengqi Rong, Yining Yang, Haitao Lin, Minglei Lu`,
         status: "review",
         statusText: "Under Review (Applied 2026-11-19)",
@@ -500,7 +500,7 @@ window.additionalPatentsData = [
     {
         image: "./patents/Geniworld.webp", // TODO: 修改为正确的专利图片路径
         title: "一种基于引导进度建模的机器人世界动作模型预训练方法",
-        patentNo: "2026110518",
+        patentNo: "2026110518CN",
         inventors: `Hanyang Yu, He Zhang, Yubo Dong, Minglei Lu, <b>Jingbo Zhang</b>`,
         status: "review",
         statusText: "Under Review (Applied 2026-11-19)",
