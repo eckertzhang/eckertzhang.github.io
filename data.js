@@ -188,7 +188,7 @@ window.publicationsData = [
             "Ziyu Zhang", "Jingbo Zhang+", "Zheng Gu | https://edward3862.github.io/", "Xiang Gao",
             "Shuhan Shen#",
         ],
-        venue: `Under review, 2026`, // alt: Fourteenth International Conference on 3D Vision (<strong>3DV</strong>), 2027
+        venue: `Fourteenth International Conference on 3D Vision (<strong>3DV</strong>), 2027`,
     },
     {
         image: "./papers/2026_Free360Head/Free360Head.webp",
