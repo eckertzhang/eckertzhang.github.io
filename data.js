@@ -27,6 +27,69 @@
 
 window.publicationsData = [
     {
+        image: "./papers/2026_Progressive_Embodied_Auto/Progressive_Embodied_Auto.webp",
+        imageFit: "fill",
+        title: "Progressive Embodied Autonomy through Adaptive Human–Robot Shared Control",
+        authors: [
+            "Yu Liu", "Fei Yan", "Xingyu Hou", "Hanyang Yu", "Jiancong Sun",
+            "Hetian Guo", "Shuo Wang", "Xuan Song", "Jingbo Zhang#", "Zipei Fan#",
+        ],
+        venue: `Under review, 2026`, // alt: Robotics: Science and Systems (<strong>RSS</strong>), 2027
+        page: "",
+        pdf: "",
+        code: "",
+        bibtex: "",
+        show: false,
+        pin: false,
+    },
+    {
+        image: "./papers/2026_OP-WAM/OP-WAM.webp",
+        imageFit: "fill",
+        title: "OP-WAM: Object-Prioritized World-Action Models",
+        authors: [
+            "Chengyu Miao", "Yu Liu", "Jialiang Zhang", "Xuan Song", "Jingbo Zhang#", "Zipei Fan#",
+        ],
+        venue: `Under review, 2026`, // alt: Robotics: Science and Systems (<strong>RSS</strong>), 2027
+        page: "",
+        pdf: "",
+        code: "",
+        bibtex: "",
+        show: false,
+        pin: false,
+    },
+    {
+        image: "./papers/2026_Steer-S1/steer.webp",
+        imageFit: "fill",
+        title: "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+        authors: [
+            "Hanyang Yu", "Haitao Lin | https://hetolin.github.io/", "Qijin She", "Wun Lam Yeung",
+            "Yu Liu", "Yutong Wang", "Jingbo Zhang", "Zeyu Huang", "He Zhang", "Zeming Li", "Ping Tan",
+        ],
+        venue: `Under review, 2026`, // alt: Robotics: Science and Systems (<strong>RSS</strong>), 2027
+        page: "",
+        pdf: "",
+        code: "",
+        bibtex: "",
+        show: false,
+        pin: false,
+    },
+    {
+        image: "./papers/2026_ARE-WAM/ARE-WAM.webp",
+        imageFit: "fill",
+        title: "ARE-WAM: Autoregressive Encoding for Long-Context World Action Modeling",
+        authors: [
+            "Jingshun Huang", "Haitao Lin | https://hetolin.github.io/", "Hanyang Yu", "Jinwei Li",
+            "Jingbo Zhang", "Yanwei Fu", "Jianlan Luo",
+        ],
+        venue: `Under review, 2026`, // alt: Robotics: Science and Systems (<strong>RSS</strong>), 2027
+        page: "",
+        pdf: "",
+        code: "",
+        bibtex: "",
+        show: false,
+        pin: false,
+    },
+    {
         image: "./papers/2026_SeGo-WAM/SeGo-WAM.webp",
         imageFit: "fill",
         title: "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
