@@ -245,7 +245,7 @@ window.publicationsData = [
         venue: `Under review, 2026`,
     },
     {
-        image: "./papers/2026_StructMesh-GS/pipeline.jpg",
+        image: "./papers/2026_StructMesh-GS/pipeline.webp",
         title: "StructMesh-GS: Structure-Adaptive Mesh Refinement of Geometry-Grounded Gaussians for Indoor Reconstruction",
         authors: [
             "Ziyu Zhang", "Jingbo Zhang+", "Zheng Gu | https://edward3862.github.io/", "Xiang Gao",

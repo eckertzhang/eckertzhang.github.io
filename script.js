@@ -1,5 +1,7 @@
-// 标签页切换功能
-document.addEventListener('DOMContentLoaded', function() {
+// script.js 位于 body 末尾，执行时上方 DOM 已解析完毕，直接运行即可；
+// 不等 DOMContentLoaded，因为它会被 defer 的第三方脚本拖慢，导致论文/专利迟迟不渲染
+(function() {
+    // 标签页切换功能
     // 获取所有标签按钮和内容区域
     const tabButtons = document.querySelectorAll('.tab-btn');
     const tabContents = document.querySelectorAll('.tab-content');
@@ -47,16 +49,32 @@ document.addEventListener('DOMContentLoaded', function() {
         return d ? ` width="${d.w}" height="${d.h}"` : '';
     }
 
-    // 缩略图：有 clip 字段的条目渲染为自动播放的静音循环视频（由 GIF 转码而来），否则渲染图片
+    // 缩略图：有 clip 字段的条目渲染为静音循环视频（由 GIF 转码而来），否则渲染图片。
+    // 视频用 preload="none" 且不设 autoplay，先只显示 poster，由 clipObserver 在接近视口时再加载播放
     function renderThumb(item, imgClass, alt, imgStyle) {
         const styleAttr = imgStyle ? ` style="${imgStyle}"` : '';
         if (item.clip) {
-            return `<video class="${imgClass}"${styleAttr}${dimAttr(item.image)} autoplay muted loop playsinline preload="metadata" poster="${item.image}">
+            return `<video class="${imgClass}"${styleAttr}${dimAttr(item.image)} muted loop playsinline preload="none" poster="${item.image}" data-lazy-clip>
                         <source src="${item.clip}.webm" type="video/webm">
                         <source src="${item.clip}.mp4" type="video/mp4">
                     </video>`;
         }
         return `<img src="${item.image}" alt="${alt}" loading="lazy" decoding="async"${dimAttr(item.image)} class="${imgClass}"${styleAttr}>`;
+    }
+
+    // 进入视口（上下各提前 200px）时播放，离开时暂停，避免首屏一次性下载所有视频
+    const clipObserver = new IntersectionObserver(entries => {
+        entries.forEach(({ target: video, isIntersecting }) => {
+            if (isIntersecting) {
+                video.muted = true;
+                video.play().catch(() => {});
+            } else {
+                video.pause();
+            }
+        });
+    }, { rootMargin: '200px 0px' });
+    function observeClips(root) {
+        root.querySelectorAll('video[data-lazy-clip]').forEach(v => clipObserver.observe(v));
     }
 
     // ====== 论文 / 专利：从 data.js 渲染 ======
@@ -157,12 +175,14 @@ document.addEventListener('DOMContentLoaded', function() {
     const publicationsList = document.getElementById('publicationsList');
     if (publicationsList) {
         [...pinnedPubs, ...mainPubs.filter(unpinned)].forEach(pub => publicationsList.appendChild(renderPublicationCard(pub)));
+        observeClips(publicationsList);
     }
 
     // 渲染专利列表
     const patentsList = document.getElementById('patentsList');
     if (patentsList && Array.isArray(window.patentsData)) {
         window.patentsData.forEach(pat => patentsList.appendChild(renderPatentCard(pat)));
+        observeClips(patentsList);
     }
 
     // 展开/折叠专利列表（数据来自 data.js 的 additionalPatentsData）
@@ -173,6 +193,7 @@ document.addEventListener('DOMContentLoaded', function() {
     function loadMorePatents() {
         const extraPatents = Array.isArray(window.additionalPatentsData) ? window.additionalPatentsData : [];
         extraPatents.forEach(pat => additionalPatentsContainer.appendChild(renderPatentCard(pat)));
+        observeClips(additionalPatentsContainer);
 
         const collapseButtonContainer = document.createElement('div');
         collapseButtonContainer.className = 'text-center mt-8 pt-6 border-t border-gray-200';
@@ -300,6 +321,7 @@ document.addEventListener('DOMContentLoaded', function() {
         extraPubs.filter(unpinned).forEach(pub => {
             additionalContainer.appendChild(renderPublicationCard(pub));
         });
+        observeClips(additionalContainer);
 
         // 在列表末尾添加折叠按钮
         const collapseButtonContainer = document.createElement('div');
@@ -646,4 +668,4 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     console.log('个人主页初始化完成');
-});
+})();
