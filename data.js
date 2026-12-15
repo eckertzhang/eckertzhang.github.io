@@ -263,6 +263,7 @@ window.publicationsData = [
         ],
         venue: `Under review, 2026`, // alt: IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>), 2027
         // page: "https://bestzzhang.github.io/VAM/",
+        pdf: "https://arxiv.org/pdf/2612.19307",
     },
     {
         image: "./papers/2025_da4d/da4d_poster.webp",
