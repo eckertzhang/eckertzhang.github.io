@@ -165,7 +165,7 @@ window.publicationsData = [
             "Hanyang Yu | https://hanyangyu1021.github.io/", "Wei Han", "Hetian Guo",
             "Haitao Lin | https://hetolin.github.io/", "Xuan Song", "Jingbo Zhang#", "Zipei Fan#",
         ],
-        venue: `Under review, 2026`, // alt: International Conference on Learning Representations (<strong>ICLR</strong>), 2027
+        venue: `International Conference on Learning Representations (<strong>ICLR</strong>), 2027`,
         // page: "https://bestzzhang.github.io/VAM/",
     },
     {
@@ -179,7 +179,7 @@ window.publicationsData = [
             "Haitao Lin | https://hetolin.github.io/", "Shenghao Zhang", "Yuzhen Liu",
             "Jing Liao# | https://www.cityu.edu.hk/stfprofile/jingliao.htm",
         ],
-        venue: `Under review, 2026`, // alt: International Conference on Learning Representations (<strong>ICLR</strong>), 2027
+        venue: `International Conference on Learning Representations (<strong>ICLR</strong>), 2027`,
         page: "https://bestzzhang.github.io/VAM/",
         pin: true,
     },
@@ -242,7 +242,7 @@ window.publicationsData = [
             "Huaiyuan Xu | https://huaiyuanxu.github.io/", "Jiahui Xu", "Yijie Guo", "Yi Wang", "Qiang Zhang",
             "Lap-Pui Chau",
         ],
-        venue: `Under review, 2026`,
+        venue: `International Conference on Learning Representations (<strong>ICLR</strong>), 2027`,
     },
     {
         image: "./papers/2026_StructMesh-GS/pipeline.webp",
