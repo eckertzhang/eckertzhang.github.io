@@ -96,7 +96,7 @@ window.publicationsData = [
         authors: [
             "Yu Liu", " Jialiang Zhang", "Haitao Lin+ | https://hetolin.github.io/",
             "Ziyi Cai", "Yanqi Bao", "Zhitong Huang", "He Zhang", "Shuo Wang",
-            "zipei fan#", "Jingbo Zhang#+", 
+            "Zipei Fan#", "Jingbo Zhang#+", 
         ],
         venue: `Under review, 2026`, // alt: IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>), 2027
         page: "https://rainyrobo.github.io/SeGo-WAM/",
