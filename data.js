@@ -510,7 +510,7 @@ window.patentsData = [
         statusText: "Granted (2018-09-07)",
     },
     {
-        image: "./patents/Geniworld.webp", // TODO: 修改为正确的专利图片路径
+        image: "./patents/SeGo-WAM.webp",
         title: "一种用于机器人操作的语义与几何驱动的世界动作生成方法",
         patentNo: "2026110490CN",
         inventors: `<b>Jingbo Zhang</b>, Yu Liu, Haitao Lin, Zhitong Huang, Minglei Lu, He Zhang, Yuchen Zhou`,
