@@ -266,6 +266,18 @@ window.publicationsData = [
         pdf: "https://arxiv.org/pdf/2612.19307",
     },
     {
+        image: "./papers/2026_IntrinSync/IntrinSync.webp",
+        imageFit: "fill",
+        title: "IntrinSync: Joint Intrinsic Decomposition and Reciprocal Rendering",
+        authors: [
+            "Zheng Gu | https://edward3862.github.io/", "Rui Huang", "Xilu Zhang", "Jingbo Zhang",
+            "Min Lu", "Zhida Sun", "Dani Lischinski", "Daniel Cohen-Or", "Hui Huang"
+        ],
+        venue: `Under review, 2026`,
+        page: "",
+        pdf: "https://arxiv.org/pdf/2610.11138",
+    },
+    {
         image: "./papers/2025_da4d/da4d_poster.webp",
         clip: "./papers/2025_da4d/da4d",
         title: "DetAny4D: Detect Anything 4D Temporally in a Streaming RGB Video",
