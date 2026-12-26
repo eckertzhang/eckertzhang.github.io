@@ -166,7 +166,8 @@ window.publicationsData = [
             "Haitao Lin | https://hetolin.github.io/", "Xuan Song", "Jingbo Zhang#", "Zipei Fan#",
         ],
         venue: `International Conference on Learning Representations (<strong>ICLR</strong>), 2027`,
-        // page: "https://bestzzhang.github.io/VAM/",
+        page: "https://rainyrobo.github.io/ReTime/",
+        pdf: "https://arxiv.org/pdf/2612.32184",
     },
     {
         image: "./papers/2026_VoxelasMemory/Voxel_as_Memory.webp",
@@ -181,6 +182,7 @@ window.publicationsData = [
         ],
         venue: `International Conference on Learning Representations (<strong>ICLR</strong>), 2027`,
         page: "https://bestzzhang.github.io/VAM/",
+        pdf: "https://arxiv.org/pdf/2612.36479",
         pin: true,
     },
     {
